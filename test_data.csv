@@ -1,0 +1,6 @@
+TestCaseID,Module,Failures,LastResult
+TC01,Login,3,0
+TC02,Search,1,1
+TC03,Cart,4,0
+TC04,Checkout,2,1
+TC05,Profile,5,0
